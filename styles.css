@@ -1,0 +1,64 @@
+ul{
+    list-style-type: circle;
+    padding: 5px;
+    border: 2px black;
+}
+
+ul li{
+    padding: 8px, 16px;
+    border-bottom: 1px black;
+}
+
+ol{
+    list-style-type: upper-roman;
+    background:#ffe5e5;
+    padding:15px;
+}
+
+ol li{
+    bacground:#ffe5e5;
+    padding:10px;
+    margin-left: 30px;
+}
+
+/* This is the first table */
+table{
+    border-collapse: collapse;
+}
+
+td, th{
+    border: 1 px black;
+    padding: 16px;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: aquamarine;
+}
+
+tbody tr:nth-child(even) {
+    background-color: rgb(248, 179, 246);
+}
+
+/* The DIV */
+
+div{
+    overflow: scroll;
+    background-color: #bdfad2;
+    width: 200px;
+    height: 200px;
+}
+
+table{
+    border-collapse: collapse;
+    width:100%;
+}
+
+td, td{
+    tetx-align:left;
+    padding: 10px;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: rgb(124, 6, 120);
+}
+
